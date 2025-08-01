@@ -1,0 +1,49 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor De Moedas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Conversor de Moedas</h1>
+        <div class="input-group">
+            <label for="valor-input">Valor</label>
+            <input type="number" placeholder="Digite o valor" id="input">
+        </div>
+
+        <div class="input-group">
+            <label for="moeda1">De:</label>
+            <select name="moeda1" id="moeda1">
+                <option value="real">Real</option>
+                <option value="dollar">Dollar</option>
+                <option value="euro">Euro</option>
+                <option value="libra">Libra</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="moeda2">Para:</label>
+            <select name="moeda2" id="moeda2">
+                <option value="real">Real</option>
+                <option value="dollar">Dollar</option>
+                <option value="euro">Euro</option>
+                <option value="libra">Libra</option>
+            </select>
+        </div>
+
+        <div class="button-convert">
+            <button id="convert-button">Converter</button>
+        </div>
+
+        <div class="output-group">
+            <label for="output">Valor Convertido:</label>
+            <input type="text" id="output" readonly> <!--readonly: Define o input somente para leitura<h1>Conversor de Moedas</h1>-->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
